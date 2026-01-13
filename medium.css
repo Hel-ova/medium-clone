@@ -1,0 +1,28 @@
+body {
+    font-family: gt-super, Georgia, Cambria, "Times New Roman", Times, serif;
+}
+.navstyle{
+    background:#ffc017 ;
+}
+.border-bottom-dark{
+       border-bottom: solid 1px rgba(41,41,41,1);
+}
+img{
+    height: 20px;
+}
+.link{
+    text-decoration: none;
+    color: black;
+}
+.img-fluid{
+    float: right;
+}
+.btn-outline-secondary:hover{
+    background-color: #ffc017;
+    border-color: #ffc017;
+
+}
+.border-top-dark{
+    border-top: solid 1px rgb(185, 182, 182);
+}
+
